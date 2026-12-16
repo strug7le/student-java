@@ -40,16 +40,12 @@ class MutableKeyExperimentTest {
 
     private static final class MutableIssueKey {
 
-        private String projectCode;
+        private final String projectCode;
         private int number;
 
         private MutableIssueKey(String projectCode, int number) {
             this.projectCode = projectCode;
             this.number = number;
-        }
-
-        private void setProjectCode(String projectCode) {
-            this.projectCode = projectCode;
         }
 
         private void setNumber(int number) {
